@@ -1,0 +1,207 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f3f6f4;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+/* Cabecera principal */
+header {
+  background-color: #14532d;
+  color: #ffffff;
+  text-align: center;
+  padding: 36px 20px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.5px;
+}
+
+/* Barra de navegación (estilo tarjeta oscura de la otra página) */
+.navbar {
+  background-color: #1e293b;
+  padding: 16px 32px;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: 24px auto 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  position: sticky;
+  top: 12px;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.nav-logo a {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.activo {
+  color: #ffffff;
+}
+
+/* Destacamos el último enlace ("Denunciar Greenwashing") como botón verde */
+.nav-links li:last-child a {
+  background-color: #16a34a;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links li:last-child a:hover {
+  background-color: #15803d;
+}
+
+/* Contenedor principal */
+main {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Secciones */
+section {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  border-left: 5px solid #16a34a;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  color: #14532d;
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+section p {
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+section p:last-child {
+  margin-bottom: 0;
+}
+
+section ul {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+section li {
+  color: #334155;
+}
+
+section a {
+  color: #15803d;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+section a:hover {
+  color: #14532d;
+  border-bottom-color: #14532d;
+}
+
+/* Pie de página (Footer) */
+footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  margin-top: 48px;
+  border-top: 4px solid #16a34a;
+}
+
+.footer-contenido {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 36px 20px 24px 20px;
+}
+
+.footer-info {
+  max-width: 520px;
+}
+
+.footer-info h3 {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.footer-info p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #94a3b8;
+}
+
+.footer-base {
+  background-color: #0f172a;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    margin: 16px 16px 0 16px;
+    padding: 16px;
+    top: 8px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 12px 18px;
+  }
+
+  header h1 {
+    font-size: 1.75rem;
+  }
+
+  section {
+    padding: 20px;
+  }
+}

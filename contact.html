@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denunciar Greenwashing - Contacto</title>
+  <link rel="stylesheet" href="estilos/contact.css" />
+</head>
+<body>
+  <header>
+    <h1>Denunciar Greenwashing</h1>
+  </header>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <a href="index.html">Índice</a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="examples.html">Casos comparativos</a></li>
+      <li><a href="certifications.html">Certificaciones</a></li>
+      <li><a href="contact.html" class="activo">Denunciar Greenwashing</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <h2>¿Has visto publicidad engañosa ambiental?</h2>
+      <p>
+        Completa este formulario sencillo con los datos del producto, anuncio o campaña para registrar el caso y analizarlo. Los campos marcados con <strong>*</strong> son obligatorios.
+      </p>
+    </section>
+
+    <section class="formulario-seccion">
+      <h2>Formulario de reporte</h2>
+      <form class="form-denuncia" action="#" method="post">
+        <div class="campo">
+          <label for="nombre">Tu nombre o alias (opcional)</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Laura G." />
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico *</label>
+          <input type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required />
+        </div>
+
+        <div class="campo">
+          <label for="empresa">Marca o empresa denunciada *</label>
+          <input type="text" id="empresa" name="empresa" placeholder="Ej. Marca X" required />
+        </div>
+
+        <div class="campo">
+          <label for="sector">Sector *</label>
+          <select id="sector" name="sector" required>
+            <option value="" selected disabled>Selecciona un sector</option>
+            <option value="moda">Moda y textil</option>
+            <option value="alimentacion">Alimentación y bebidas</option>
+            <option value="cosmetica">Cosmética y limpieza</option>
+            <option value="energia-transporte">Energía y transporte</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="tipo-engano">Tipo de posible greenwashing *</label>
+          <select id="tipo-engano" name="tipo-engano" required>
+            <option value="" selected disabled>Elige una opción</option>
+            <option value="afirmacion-vaga">Afirmaciones vagas ("eco", "verde", "natural")</option>
+            <option value="sello-falso">Sello o etiqueta sin certificación oficial</option>
+            <option value="compensacion-dudosa">Compensaciones de carbono poco claras</option>
+            <option value="ocultacion-impacto">Ocultar impacto principal tras un detalle menor</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="enlace">Enlace al anuncio, web o producto (opcional)</label>
+          <input type="url" id="enlace" name="enlace" placeholder="https://ejemplo.com/producto" />
+        </div>
+
+        <div class="campo campo-completo">
+          <label for="descripcion">Describe el caso *</label>
+          <textarea
+            id="descripcion"
+            name="descripcion"
+            rows="5"
+            placeholder="Explica qué promete la marca, dónde lo viste y por qué consideras que puede ser engañoso..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="campo campo-completo campo-checkbox">
+          <label class="checkbox-label">
+            <input type="checkbox" name="confirmacion" required />
+            <span>Confirmo que la información aportada es veraz según mi conocimiento.</span>
+          </label>
+        </div>
+
+        <div class="acciones-form campo-completo">
+          <button type="submit" class="btn-enviar">Enviar reporte</button>
+          <button type="reset" class="btn-limpiar">Limpiar campos</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-contenido">
+      <div class="footer-info">
+        <h3>Observatorio de Sostenibilidad</h3>
+        <p>Promoviendo el consumo informado y la transparencia ambiental frente al greenwashing.</p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>&copy; 2026 Proyecto Educativo sobre Greenwashing.</p>
+      <p>Todos los derechos reservados.</p>
+      <p>Jesús García Gallego 1DAM A - Sostenibilidad</p>
+    </div>
+  </footer>
+</body>
+</html>
